@@ -1,0 +1,6 @@
+tmp/
+*_old
+*_backup
+.idea/
+*.DS_Store
+*Thumbs.db
